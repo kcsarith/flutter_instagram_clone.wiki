@@ -6,7 +6,8 @@
 # Widgets
 ## BottomNavigationBar
 ### Properties
-* ```items:``` Takes in props of a ```final Map<BottomNavItem, IconData> items``` and maps the item, and icon to a ```MapEntry(item.toString(), BottomNavigationBarItem())``` with an empty label, and the icon like so.
+* backgroundColor: takes in a Color.
+* items: Takes in props of a ```final Map<BottomNavItem, IconData> items``` and maps the item, and icon to a ```MapEntry(item.toString(), BottomNavigationBarItem())``` with an empty label, and the icon like so.
 ```dart
 @override
 Widget build (BuildContext context){
