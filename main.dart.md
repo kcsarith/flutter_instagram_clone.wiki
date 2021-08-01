@@ -10,12 +10,20 @@ In order for the app to await initialization before it continues, it must have `
 
 # MyApp StatelessWidget
 ## Widget tree
-* MultiRepositoryProvider
-  * MultiBlocProvider
-    * MaterialApp
+* MultiRepositoryProvider()
+  * MultiBlocProvider()
+    * MaterialApp()
 
 ### MultiRepositoryProvider properties
+* providers: []
+* child: 
 
-## MultiBlocProvider properties
-
+### MultiBlocProvider properties
+* providers: []
+* child:
 ### MaterialApp properties
+* title:
+* showDebugCheckedModeBanner:
+* theme:
+* onGenerateRoute:
+* initialRoute:
