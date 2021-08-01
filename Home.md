@@ -4,13 +4,15 @@ There are about just as many Blocs and Cubits as there are screens.
 # Repository
 There is only one repository, and that is the ```AuthRepository``` which communicates with the Firebase servers. Repositories are usually attached to Blocs and Cubits in the constructor as well as in the ```RepositoryProvider``` for the main.dart file.
 # Bloc
-* AuthBloc
+Usually have streams, yields data and is triggered by ```add(Event)```
+* AuthBloc - listens if the user changes.
 * CommentsBloc
 * NotificationBloc
 * ProfileBloc
 * EditProfileBloc
 
 # Cubit
+Emits states with streams hidden.
 * LoginCubit
 * SignupCubit
 * NavCubit
