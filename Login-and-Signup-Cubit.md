@@ -25,8 +25,19 @@ The Cubit takes in an AuthRepository so if we want to use it in context of our C
 
 ## Methods
 Since these Cubits extend State, they can use the ```state.copyWith``` despite only having the AuthRepository as the constructor and no state.
+
+For login/signup, they will use the ```_authRepository.login/signup``` methods and emit success or failure state.
 * usernameChanged(String value){emit(state.copyWith(username: value, status: Status.initial))}
 * emailChanged(String value){emit(state.copyWith(email: value, status: Status.initial))}
 * passwordChanged(String value){emit(state.copyWith(password: value, status: Status.initial))}
+```
+authEvent()
+    if (!state.isFormValid || state.status == Status.submitting) {
+      return;
+    }
+    emit(state.copyWith(status: Status.submitting));
+```
+No arguments need to be passed for the same reasons above, Cubit extends State it can be accessed by ```state``` dot something. That way it prevents spamming the submit button.
+
 ## Constructor
 * AuthRepository
