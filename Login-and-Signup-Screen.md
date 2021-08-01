@@ -1,4 +1,4 @@
-The ```Static Route route``` returns a ```PageRouteBuilder()``` with a ```BlocProvider<LoginCubit>()``` that creates the ```Cubit()``` with an authRepository argument  ```context.read<AuthRepository>()``` and has the ```Screen()``` itself as the child.
+The ```Static Route route``` returns a ```PageRouteBuilder()``` with a ```BlocProvider<Cubit>()``` that creates the ```Cubit()``` with an authRepository argument  ```context.read<AuthRepository>()``` and has the ```Screen()``` itself as the child.
 
 # Screen Widget tree
 * WillPopScope with an onWillPop returning false.
