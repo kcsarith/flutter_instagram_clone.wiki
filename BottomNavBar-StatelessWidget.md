@@ -9,6 +9,9 @@
 * backgroundColor: takes in a Color.
 * selectedItemColor: takes in a Color as well, but in this case, it used ```Theme.of(context).primaryColor```
 * unselectedItemColor: takes in a Color.
+* currentIndex: in this case, it uses the ```selectedItem``` parameter's index of the ```BottomNavItem``` like so  ```
+BottomNavItem.values.indexOf(selectedItem)
+```
 * items: Takes in props of a ```final Map<BottomNavItem, IconData> items``` and maps the item, and icon to a ```MapEntry(item.toString(), BottomNavigationBarItem())``` with an empty label, and the icon like so.
 ```dart
 @override
