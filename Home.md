@@ -2,7 +2,7 @@ Welcome to the flutter_instagram_clone wiki!
 There are about just as many Blocs and Cubits as there are screens.
 
 # Repository
-AuthRepository
+There is only one repository, and that is the ```AuthRepository``` which communicates with the Firebase servers. Repositories are usually attached to Blocs and Cubits in the constructor as well as in the ```RepositoryProvider``` for the main.dart file.
 # Bloc
 * AuthBloc
 * CommentsBloc
