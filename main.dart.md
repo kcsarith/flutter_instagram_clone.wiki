@@ -2,9 +2,10 @@ This file is the entry way to the app. It contains a ```void main() async {}``` 
 
 
 # main() async {} function
-* WidgetsFlutterBinding.ensureInitialized();
-* await Firebase.initializeApp();
-* runApp(MyApp)
+In order for the app to await initialization before it continues, it must have ```WidgetsFlutterBinding.ensureInitialized();```
+
+```await Firebase.initializeApp();``` is there to initialize Firebase.
+```runApp(MyApp)``` is the root of the entire widget tree.
 
 # MyApp StatelessWidget
 ## Widget tree
