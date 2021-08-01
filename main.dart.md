@@ -15,12 +15,12 @@ In order for the app to await initialization before it continues, it must have `
     * MaterialApp()
 
 ### MultiRepositoryProvider properties
-* providers: []
-* child: 
+* providers: [RepositoryProvider<AuthRepository>(create: (_) => AuthRepository())]
+* child: MultiBlocProvider()
 
 ### MultiBlocProvider properties
-* providers: []
-* child:
+* providers: [BlocProvider<AuthBloc>(create: (context) {return AuthBloc(authRepository: context.read());})]
+* child: MaterialApp()
 ### MaterialApp properties
 * title:
 * showDebugCheckedModeBanner:
