@@ -9,6 +9,8 @@
 * backgroundColor: takes in a Color.
 * selectedItemColor: takes in a Color as well, but in this case, it used ```Theme.of(context).primaryColor```
 * unselectedItemColor: takes in a Color.
+* showSelectedLabels: false, which is used to make the nav items not move when selected for centering vertical purposes.
+* showUnselectedLabels: false, which is used to make the nav items not move when unselected for centering vertical purposes.
 * currentIndex: in this case, it uses the ```selectedItem``` parameter's index of the ```BottomNavItem``` like so
 ```dart
 BottomNavItem.values.indexOf(selectedItem)
