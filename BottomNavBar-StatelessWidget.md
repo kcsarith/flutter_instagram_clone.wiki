@@ -7,6 +7,7 @@
 ## BottomNavigationBar
 ### Properties
 * backgroundColor: takes in a Color.
+* selectedItemColor: takes in a Color as well, but in this case, it used ```Theme.of(context).primaryColor```
 * items: Takes in props of a ```final Map<BottomNavItem, IconData> items``` and maps the item, and icon to a ```MapEntry(item.toString(), BottomNavigationBarItem())``` with an empty label, and the icon like so.
 ```dart
 @override
