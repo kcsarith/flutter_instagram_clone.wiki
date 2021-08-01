@@ -23,6 +23,9 @@ Has various ```stateChanged``` methods that emit the value passed in to change t
 
 The Cubit takes in an AuthRepository so if we want to use it in context of our Cubit, it needs to be typed to the type ```Cubit<AuthRepository>```.
 
+## Cubit Constructor
+* AuthRepository
+
 ## Cubit Methods
 Since these Cubits extend State, they can use the ```state.copyWith``` despite only having the AuthRepository as the constructor and no state.
 
@@ -38,6 +41,3 @@ authEvent()
     emit(state.copyWith(status: Status.submitting));
 ```
 No arguments need to be passed for the same reasons above, Cubit extends State it can be accessed by ```state``` dot something. That way it prevents spamming the submit button.
-
-## Cubit Constructor
-* AuthRepository
