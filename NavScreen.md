@@ -1,5 +1,8 @@
 # Variables
-* ```const Map<BottomNavItem, IconData> items``` which is an object of the enum and icon data.
+* ```const Map<BottomNavItem, IconData> items``` which is an object of each bottom nav enum and icon data.
+  * This will be passed down as a prop to the BottomNavBar
 
 # Widgets
-* ```BottomNavBar()```
+* ```WillPopScope()``` which returns false to not go back to LoginScreen.
+* ```Scaffold()``` since this is going to be the laid out to all the screens.
+  * ```BottomNavBar(Map<BottomNavItem, IconData> items)```
