@@ -6,6 +6,7 @@
 # Widgets
 ## BottomNavigationBar
 ### Properties
+* type: BottomNavigationBar.fixed, used to change the icon's spacing
 * backgroundColor: takes in a Color.
 * selectedItemColor: takes in a Color as well, but in this case, it used ```Theme.of(context).primaryColor```
 * unselectedItemColor: takes in a Color.
