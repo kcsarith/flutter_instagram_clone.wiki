@@ -23,7 +23,7 @@ Emits states with streams hidden.
 * Splash
 * Login
 * Signup
-* Nav
+* Nav - The screens nested in the Nav do not have their own Scaffold.
   * Comments
   * Search
   * CreatePost
