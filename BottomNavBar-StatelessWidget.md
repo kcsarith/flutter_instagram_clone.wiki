@@ -1,3 +1,7 @@
+# Constructor
+* ```final Map<BottomNavItem, IconData> items```
+* ```final BottomNavItem selectedItem```
+* ```final Function(int) onTap;```
 
 # Properties
 * ```items:``` Takes in props of a ```final Map<BottomNavItem, IconData> items``` and maps the item, and icon to a ```MapEntry(item.toString(), BottomNavigationBarItem())``` with an empty label, and the icon like so.
