@@ -1,4 +1,4 @@
-The State and the Cubit both have a ```copyWith``` variable to not mutate it.
+The State and the Cubit both have a ```copyWith``` variable allows modifying the State while maintaining the parts that were not modified. Calling copwyWith only changing the email for example will only modify email and sets null values (username, password) to the existing value.
 
 # State
 Has an enum placed on the global scope called ```Status```, which is used as a constructor for the State.
