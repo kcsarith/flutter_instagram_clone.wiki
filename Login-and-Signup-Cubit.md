@@ -7,14 +7,14 @@ Has an enum placed on the global scope called ```Status```, which is used as a c
 3. success
 4. error
 
-## Constructor
+## State Constructor
 * ```String username```
 * ```String email```
 * ```String password```
 * ```SignupStatus status```
 * ```Failure failure```
 
-## Variables
+## State Variables
 * ```bool get isValid``` returns true or false based on ```(username.isNotEmpty && email.isNotEmpty && password.isNotEmpty ||
           status == Status.submitting)```
 
@@ -23,7 +23,7 @@ Has various ```stateChanged``` methods that emit the value passed in to change t
 
 The Cubit takes in an AuthRepository so if we want to use it in context of our Cubit, it needs to be typed to the type ```Cubit<AuthRepository>```.
 
-## Methods
+## Cubit Methods
 Since these Cubits extend State, they can use the ```state.copyWith``` despite only having the AuthRepository as the constructor and no state.
 
 For login/signup, they will use the ```_authRepository.login/signup``` methods and emit success or failure state.
@@ -39,5 +39,5 @@ authEvent()
 ```
 No arguments need to be passed for the same reasons above, Cubit extends State it can be accessed by ```state``` dot something. That way it prevents spamming the submit button.
 
-## Typing
+## Cubit Constructor
 * AuthRepository
