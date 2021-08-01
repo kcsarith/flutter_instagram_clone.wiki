@@ -1,0 +1,21 @@
+The State and the Cubit both have a ```copyWith``` variable to not mutate it.
+
+The Cubit takes in an AuthRepository so if we want to use it in context of our Cubit, it needs to be typed to the type ```Cubit<AuthRepository>```.
+
+# State
+Has an enum called ```Status```, which is used as a constructor for the State.
+1. initial
+2. submitting
+3. success
+4. error
+
+## Constructor
+* ```String username```
+* ```String email```
+* ```String password```
+* ```SignupStatus status```
+* ```Failure failure```
+
+# Cubit
+## Constructor
+* AuthRepository
