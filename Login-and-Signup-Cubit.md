@@ -18,7 +18,7 @@ Has an enum placed on the global scope called ```Status```, which is used as a c
 
 ## Variables
 * ```bool get isValid``` returns true or false based on ```(username.isNotEmpty && email.isNotEmpty && password.isNotEmpty ||
-          status == SignupStatus.submitting)```
+          status == Status.submitting)```
 
 # Cubit
 ## Constructor
