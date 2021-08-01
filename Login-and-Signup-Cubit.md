@@ -21,5 +21,6 @@ Has an enum placed on the global scope called ```Status```, which is used as a c
           status == Status.submitting)```
 
 # Cubit
+Has various ```stateChanged``` methods that emit the value passed in to change the state and also the status to ```State.initial()```
 ## Constructor
 * AuthRepository
