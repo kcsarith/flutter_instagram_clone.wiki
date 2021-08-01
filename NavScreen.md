@@ -5,4 +5,4 @@
 # Widgets
 * ```WillPopScope()``` which returns false to not go back to LoginScreen.
 * ```Scaffold()``` since this is going to be the laid out to all the screens.
-  * ```BottomNavBar(Map<BottomNavItem, IconData> items)```
+  * ```BottomNavBar(items, selectedItem, )```
