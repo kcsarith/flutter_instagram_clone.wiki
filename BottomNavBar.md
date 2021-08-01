@@ -1,0 +1,1 @@
+Takes in props of a ```final Map<BottomNavItem, IconData> items```
