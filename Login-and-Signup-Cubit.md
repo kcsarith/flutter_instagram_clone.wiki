@@ -39,5 +39,5 @@ authEvent()
 ```
 No arguments need to be passed for the same reasons above, Cubit extends State it can be accessed by ```state``` dot something. That way it prevents spamming the submit button.
 
-## Constructor
+## Typing
 * AuthRepository
