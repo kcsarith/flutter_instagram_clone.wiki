@@ -37,3 +37,4 @@ Emits states with streams hidden.
 
 # Models
 * Failure
+* User
