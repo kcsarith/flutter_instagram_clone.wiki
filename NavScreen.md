@@ -8,3 +8,4 @@ The pages are rendered in a ```Stack()``` widget to keep the BottomNavBar persis
 * ```WillPopScope()``` which returns false to not go back to LoginScreen.
 * ```Scaffold()``` since this is going to be the laid out to all the screens.
   * ```BottomNavBar(items, selectedItem, onTap)``` which is a custom widget.
+* ```TabNavigator``` is a custom widget.
