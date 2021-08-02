@@ -13,7 +13,7 @@ This is an enum that passed into the constructor and has 3 enums with Factory co
 
 ## Factory constructors
 1. ```factory AuthState.unknown() => const AuthState();``` gives the initial value.
-2. ```factory AuthState.authenticated({@required auth.User user}) => {AuthState(return user: user, status: AuthStatus.authenticated);}```
+2. ```factory AuthState.authenticated({@required auth.User user}) => {return AuthState(user: user, status: AuthStatus.authenticated);}```
 3. ```factory AuthState.unauthenticated() => const AuthState(status: AuthStatus.unauthenticated);```
 
 # AuthEvent
