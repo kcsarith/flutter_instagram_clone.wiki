@@ -1,3 +1,5 @@
+The pages are rendered in a ```Stack()``` widget to keep the BottomNavBar persistent.
+
 # Variables
 * ```const Map<BottomNavItem, IconData> items``` which is an object of each bottom nav enum and icon data.
   * This will be passed down as a prop to the BottomNavBar
